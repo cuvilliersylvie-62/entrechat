@@ -145,11 +145,11 @@ const POLES=[
 const MISSIONS=[
  {id:'m1',n:1,pole:1,t:"Je découvre Entrechat",dur:"2 h",prod:"Annexe 1 : carte d'identité de la boutique",comp:"Rechercher et exploiter des informations sur l'entreprise",ready:true},
  {id:'m2',n:2,pole:1,t:"J'accueille en boutique et au téléphone",dur:"2 h",prod:"Annexe 2 : script d'accueil et fiche message",comp:"Accueillir le client en face à face et au téléphone, transmettre une information",ready:true},
- {id:'m3',n:3,pole:2,t:"Je réceptionne et je range une livraison",dur:"2 h",prod:"Annexe 3 : contrôle de livraison",comp:"Participer à la réception et au rangement des produits"},
- {id:'m4',n:4,pole:2,t:"Je mets en valeur les produits",dur:"2 h",prod:"Annexe 4 : projet de vitrine de Noël",comp:"Participer à la mise en valeur de l'offre"},
- {id:'m5',n:5,pole:3,t:"Je conseille et je vends",dur:"3 h",prod:"Annexe 5 : argumentaire CAP",comp:"Conseiller le client et argumenter"},
- {id:'m6',n:6,pole:3,t:"J'encaisse et je fidélise",dur:"2 h",prod:"Annexe 6 : proposition de fidélisation",comp:"Encaisser et participer à la fidélisation"},
- {id:'m7',n:7,pole:3,t:"Je présente mon travail à la gérante",dur:"2 h + oral",prod:"Oral de 5 min",comp:"Rendre compte de son activité à l'oral"}];
+ {id:'m3',n:3,pole:2,t:"Je réceptionne et je range une livraison",dur:"2 h",prod:"Annexe 3 : contrôle de livraison",comp:"Participer à la réception et au rangement des produits",ready:true},
+ {id:'m4',n:4,pole:2,t:"Je mets en valeur les produits",dur:"2 h",prod:"Annexe 4 : projet de vitrine de Noël",comp:"Participer à la mise en valeur de l'offre",ready:true},
+ {id:'m5',n:5,pole:3,t:"Je conseille et je vends",dur:"3 h",prod:"Annexe 5 : argumentaire CAP",comp:"Conseiller le client et argumenter",ready:true},
+ {id:'m6',n:6,pole:3,t:"J'encaisse et je fidélise",dur:"2 h",prod:"Annexe 6 : proposition de fidélisation",comp:"Encaisser et participer à la fidélisation",ready:true},
+ {id:'m7',n:7,pole:3,t:"Je présente mon travail à la gérante",dur:"2 h + oral",prod:"Oral de 5 min",comp:"Rendre compte de son activité à l'oral",ready:true}];
 
 const M={
 m1:{
@@ -224,7 +224,186 @@ m2:{
   ["Fiche message : M. Hugo Petit appelle le mardi à 16 h 10. Il veut offrir une bougie WoodWick à sa femme pour Noël et demande si on peut faire un paquet cadeau et l'expédier. Il souhaite être rappelé au 07 98 76 54 32. Complète la fiche (qui, coordonnées, date et heure, objet, action à faire).","ta","Personne et numéro fictifs."],
   ["Au Pop-up Christmas Store, comment as-tu accueilli les clients ? Que ferais-tu mieux maintenant ?","ta"]],
  attendus:["« Boutique Entrechat, [prénom] à votre écoute, bonjour ! »","« Bonjour madame / monsieur ! » avec le sourire et le regard, puis « Je vous laisse regarder, n'hésitez pas si vous avez besoin. »","Questions ouvertes : « Que recherchez-vous ? », « C'est pour une occasion particulière ? », « Quel style aimez-vous ? »","« Merci de votre visite, très bonne journée ! » (ou « Au plaisir de vous revoir ! »)","Qui : M. Hugo Petit · Tél. : 07 98 76 54 32 · Date/heure : mardi, 16 h 10 · Objet : bougie WoodWick pour offrir (Noël), demande de paquet cadeau et d'expédition · Action : le rappeler pour confirmer (modèle, prix, délai de livraison) · Pris par : prénom de l'élève.","Réponse personnelle : valoriser une analyse honnête de sa pratique et une piste d'amélioration concrète."],
- auto:["J'accueille un client en suivant les 5 étapes.","Je sais décrocher le téléphone avec une formule professionnelle.","Je sais prendre un message complet.","J'utilise un langage professionnel (vouvoiement, formules de politesse).","J'ai travaillé en autonomie."]}
+ auto:["J'accueille un client en suivant les 5 étapes.","Je sais décrocher le téléphone avec une formule professionnelle.","Je sais prendre un message complet.","J'utilise un langage professionnel (vouvoiement, formules de politesse).","J'ai travaillé en autonomie."]},
+m3:{
+ desc:"Une livraison arrive : tu contrôles les colis et la marchandise avec les documents, tu signales les anomalies, puis tu ranges les produits en réserve et en rayon.",
+ alert:"La livraison de cette mission est <b>fictive</b> : les marques sont celles de la boutique, mais les quantités et les pointures sont inventées pour l'exercice.",
+ role:"Ce matin, le transporteur livre plusieurs cartons chez Entrechat. La gérante est occupée avec une cliente : elle te demande de réceptionner la livraison, de vérifier qu'il ne manque rien et de ranger les produits.",
+ obj:["Connaître les étapes de la réception d'une livraison.","Contrôler une livraison avec le bon de commande et le bon de livraison.","Repérer une anomalie et la signaler.","Ranger les produits en réserve et en rayon."],
+ todo:["Je lis les ressources R10 à R13.","Je réalise l'atelier (3 activités).","Je relève le défi (6 questions).","Je complète l'annexe 3.","Je fais mon autoévaluation."],
+ res:[
+  {r:"R10",t:"Les étapes de la réception",h:`<ol><li><b>Compter les colis</b> devant le livreur.</li><li><b>Vérifier l'état des cartons</b> : abîmés, ouverts, mouillés ?</li><li><b>Signer le bon du transporteur</b>. S'il y a un problème, on écrit des <b>réserves</b> : « 1 carton abîmé ».</li><li><b>Ouvrir les cartons</b> et comparer les produits avec le <b>bon de livraison</b> : références, pointures, couleurs, quantités, état.</li><li><b>Comparer</b> le bon de livraison avec le <b>bon de commande</b>.</li><li><b>Signaler les anomalies</b> à la gérante : produit manquant, erreur, produit abîmé.</li><li><b>Étiqueter et ranger</b> les produits.</li></ol>`},
+  {r:"R11",t:"Les documents de la livraison",h:`<table><tr><th>Bon de commande</th><td>La liste de ce que la boutique a <b>demandé</b> au fournisseur. La gérante l'envoie <b>avant</b> la livraison.</td></tr><tr><th>Bon de livraison</th><td>La liste de ce que le fournisseur a <b>envoyé</b>. Il accompagne les cartons.</td></tr><tr><th>Facture</th><td>Le document qui indique la <b>somme à payer</b> au fournisseur.</td></tr></table><p><b>Contrôle quantitatif</b> : on compte (colis, articles). <b>Contrôle qualitatif</b> : on vérifie l'état et la conformité des produits.</p>`},
+  {r:"R12",t:"La commande et la livraison du jour (documents fictifs)",h:`<p><b>Bon de commande n° 1207</b> · Fournisseur : Pataugas</p><table><tr><th>Article</th><th>Pointure</th><th>Quantité</th></tr><tr><td>Bottines camel</td><td>37</td><td>2</td></tr><tr><td>Bottines camel</td><td>38</td><td>3</td></tr><tr><td>Bottines camel</td><td>39</td><td>2</td></tr><tr><td>Baskets blanches</td><td>38</td><td>2</td></tr><tr><td>Bottes noires</td><td>39</td><td>1</td></tr><tr><th colspan="2">Total</th><th>10 paires</th></tr></table>
+   <p style="margin-top:14px"><b>Bon de livraison n° BL-5531</b> · Fournisseur : Pataugas</p><table><tr><th>Article</th><th>Pointure</th><th>Quantité</th></tr><tr><td>Bottines camel</td><td>37</td><td>2</td></tr><tr><td>Bottines camel</td><td>38</td><td>2</td></tr><tr><td>Bottines camel</td><td>39</td><td>2</td></tr><tr><td>Baskets blanches</td><td>38</td><td>2</td></tr><tr><td>Bottes noires</td><td>40</td><td>1</td></tr><tr><th colspan="2">Total</th><th>9 paires</th></tr></table>`},
+  {r:"R13",t:"Bien ranger les produits",h:`<ul><li><b>En réserve</b> : on range par marque et par modèle, puis par <b>pointure</b> (de la plus petite à la plus grande). Les étiquettes des boîtes restent visibles et on empile sans écraser.</li><li><b>En rayon</b> : on présente un modèle (une paire, ou un pied) et on garde le reste en réserve.</li><li><b>PEPS</b> (premier entré, premier sorti) : pour les bougies, on place le stock le plus ancien devant, pour le vendre en premier.</li><li>On <b>étiquette le prix</b> avant la mise en rayon, puis on évacue les cartons vides pour garder les allées dégagées.</li></ul>`}],
+ atelier:[
+  {type:'ordre',t:"Activité 1 · Les étapes de la réception",c:"Clique sur les étapes dans le bon ordre.",
+   steps:["Compter les colis devant le livreur","Vérifier l'état des cartons","Signer le bon du transporteur (avec réserves si besoin)","Ouvrir les cartons et comparer avec le bon de livraison","Signaler les anomalies à la gérante","Étiqueter et ranger les produits"],mix:[3,0,5,2,4,1]},
+  {type:'classer',t:"Activité 2 · Quel document ?",c:"Associe chaque phrase au bon document (ressource R11).",cats:["Bon de commande","Bon de livraison","Facture"],
+   items:[["La liste des articles que la boutique a demandés au fournisseur",0],["Le document qui accompagne les cartons livrés",1],["Le document qui indique la somme à payer",2],["Je le compare avec la marchandise reçue",1],["La gérante l'a envoyé au fournisseur avant la livraison",0],["Il sert au paiement du fournisseur",2]]},
+  {type:'fiche',t:"Activité 3 · Je contrôle la livraison",c:"Compare le bon de commande et le bon de livraison de la ressource R12, puis complète la fiche de contrôle.",
+   texte:"Tu ouvres les cartons de la livraison Pataugas. Compare ligne par ligne ce qui a été commandé et ce qui a été livré.",
+   fields:[["Pointure des bottines camel où il en manque",["38"]],["Combien de paires manque-t-il pour cette pointure ?",["1","une","un"]],["Quel article a été livré dans une mauvaise pointure ?",["botte"]],["Quelle pointure a été livrée à la place de 39 ?",["40"]],["Nombre total de paires reçues",["9","neuf"]],["À qui signales-tu ces anomalies ?",["gerant","alexandra","responsable","patron"]]]}],
+ defi:[
+  ["Quand compte-t-on les colis ?",["Le lendemain","En présence du livreur","Quand on a le temps"],1],
+  ["Un carton est abîmé à la livraison. Que fais-tu ?",["Je signe sans rien dire","J'écris une réserve sur le bon du transporteur","Je jette le carton"],1],
+  ["Le bon de livraison indique…",["Ce que le fournisseur a envoyé","Le prix de vente en boutique","Ce que le client veut acheter"],0],
+  ["Il manque une paire de bottines :",["Je la remplace par une autre","Je préviens la gérante","Je n'en parle pas"],1],
+  ["En réserve, les boîtes de chaussures se rangent…",["En vrac","Par modèle, puis par pointure","Par couleur de carton"],1],
+  ["PEPS signifie :",["Premier entré, premier sorti","Prix en promotion spéciale","Petit emballage pour sac"],0]],
+ ann:[
+  ["Les étapes de la réception d'une livraison, dans l'ordre, avec tes mots","ta"],
+  ["Quelle est la différence entre le bon de commande et le bon de livraison ?","ta"],
+  ["Ma fiche de contrôle : les articles conformes et les anomalies constatées dans la livraison Pataugas","ta"],
+  ["Mon message écrit à la gérante pour signaler les anomalies","ta","Commence par « Bonjour Alexandra », indique précisément les anomalies et ce que tu proposes."],
+  ["Comment ranges-tu les boîtes de chaussures en réserve ? Pourquoi ?","ta"],
+  ["Pour les bougies, pourquoi place-t-on le stock le plus ancien devant ?","ta"]],
+ attendus:["Compter les colis devant le livreur, vérifier l'état des cartons, signer le bon du transporteur (réserves si problème), ouvrir et comparer avec le bon de livraison, comparer avec le bon de commande, signaler les anomalies, étiqueter et ranger.","Le bon de commande = ce que la boutique a demandé (envoyé avant). Le bon de livraison = ce que le fournisseur a réellement envoyé (avec les cartons).","Conformes : bottines camel 37 (2) et 39 (2), baskets blanches 38 (2). Anomalies : bottines camel 38, 2 reçues au lieu de 3 (1 manquante) ; bottes noires livrées en 40 au lieu de 39. Total : 9 paires au lieu de 10.","Message poli et précis : « Bonjour Alexandra, en contrôlant la livraison Pataugas (BL-5531), j'ai constaté qu'il manque 1 paire de bottines camel en 38 et que les bottes noires sont arrivées en 40 au lieu de 39. Souhaitez-vous que je prépare une réclamation au fournisseur ? »","Par marque et par modèle, puis par pointure croissante, étiquettes visibles : pour retrouver vite la bonne paire devant le client et éviter les erreurs.","Règle PEPS (premier entré, premier sorti) : vendre d'abord le stock ancien pour éviter qu'il reste trop longtemps (produits défraîchis, parfums de saison)."],
+ auto:["Je connais les étapes de la réception.","Je fais la différence entre bon de commande, bon de livraison et facture.","Je sais repérer une anomalie et la signaler.","Je sais ranger les produits en réserve et en rayon.","J'ai travaillé en autonomie."]},
+m4:{
+ desc:"Tu observes la vitrine de Noël, tu découvres les règles de présentation et d'étiquetage des produits, puis tu imagines ta propre vitrine.",
+ alert:"Observe bien la <b>photo de la vitrine de Noël</b> d'Entrechat (ressource R14) : elle sert de support à toute la mission.",
+ role:"Les fêtes approchent : la gérante veut que la boutique donne envie d'entrer et d'acheter. Elle te demande d'analyser la vitrine actuelle, de vérifier la présentation et l'étiquetage des rayons, puis de proposer ton idée pour la prochaine vitrine.",
+ obj:["Comprendre le rôle de la vitrine.","Connaître les règles de présentation des produits.","Connaître les règles d'affichage des prix.","Proposer un projet de vitrine cohérent."],
+ todo:["Je lis les ressources R14 à R17.","Je réalise l'atelier (3 activités).","Je relève le défi (6 questions).","Je complète l'annexe 4.","Je fais mon autoévaluation."],
+ res:[
+  {r:"R14",t:"La vitrine de Noël d'Entrechat",h:`<figure class="ph"><img src="${IMG.vitrine}" alt="La vitrine de Noël d'Entrechat" style="max-height:520px;object-fit:cover;object-position:center 55%"><figcaption>La vitrine de Noël de la boutique.</figcaption></figure><p><b>À quoi sert une vitrine ?</b> Elle attire l'attention des passants, donne envie d'entrer, montre l'offre et l'univers de la boutique, et annonce un événement (Noël, soldes, nouvelle collection).</p>`},
+  {r:"R15",t:"Les règles de présentation",h:`<ul><li><b>Hauteur des yeux</b> : c'est la zone qui vend le plus. On y place les produits à mettre en avant.</li><li><b>Facing</b> : les produits sont alignés, face au client, et le rayon est bien rempli, sans trous.</li><li><b>Regrouper par univers</b> : les colliers ensemble, les boucles d'oreilles ensemble, les bougies par couleur ou par parfum.</li><li><b>Propreté et lumière</b> : vitres propres, pas de poussière, un bon éclairage.</li><li><b>Ne pas surcharger</b> : le client doit voir chaque produit.</li></ul><figure class="ph"><img src="${IMG.murbijoux}" alt="Le mur des bijoux fantaisie organisé par type de bijou" style="max-height:420px;object-fit:cover"><figcaption>Le mur des bijoux : colliers, boucles d'oreilles et bracelets présentés par type.</figcaption></figure>`},
+  {r:"R16",t:"L'affichage des prix",h:`<ul><li>Le prix doit être <b>affiché</b>, en euros <b>toutes taxes comprises (TTC)</b>, de façon <b>lisible</b>, sur le produit ou à côté.</li><li><b>En vitrine aussi</b>, les prix doivent être visibles depuis l'extérieur.</li><li>Pour une <b>promotion</b>, on affiche l'ancien prix barré et le nouveau prix.</li></ul>`},
+  {r:"R17",t:"Construire une vitrine",h:`<ol><li><b>Choisir un thème</b> : Noël, Saint-Valentin, soldes, printemps…</li><li><b>Choisir les produits</b> : variés, de saison, les meilleures ventes.</li><li><b>Choisir 2 ou 3 couleurs</b> qui vont ensemble.</li><li><b>Composer</b> : le produit phare au centre, une construction en triangle et des hauteurs variées.</li><li><b>Ajouter le décor et l'éclairage</b>.</li><li><b>Vérifier les prix</b> : ils doivent être visibles.</li><li><b>Changer régulièrement</b> la vitrine, selon les saisons et les événements.</li></ol>`}],
+ atelier:[
+  {type:'choix',t:"Activité 1 · J'observe la vitrine de Noël",c:"Regarde la photo de la ressource R14 et réponds.",
+   qs:[["Quel est le thème de la vitrine ?",["Les soldes","Noël et les idées cadeaux","La rentrée"],1],["Quel message est écrit sur le cœur rouge ?",["« Soldes – 50 % »","« Idées cadeaux »","« Nouvelle collection »"],1],["Quels produits voit-on ?",["Uniquement des chaussures","Des sacs, des pochettes, des chaussettes, des bracelets et des décorations","De la nourriture"],1],["Quelles couleurs dominent ?",["Le rose, le blanc et la lumière dorée","Le noir et le gris","Le vert et l'orange"],0]]},
+  {type:'classer',t:"Activité 2 · Bonne pratique ou à corriger ?",c:"Classe chaque situation (ressources R15 et R16).",cats:["Bonne pratique","À corriger"],
+   items:[["Produits alignés, face au client",0],["Prix illisible ou absent",1],["Produits phares à hauteur des yeux",0],["Vitre sale et poussière sur les étagères",1],["Bijoux regroupés par type",0],["Rayon vide avec des trous",1],["Promotion avec l'ancien prix barré",0],["Vitrine inchangée depuis 6 mois",1]]},
+  {type:'ordre',t:"Activité 3 · Les étapes pour construire une vitrine",c:"Clique sur les étapes dans le bon ordre (ressource R17).",
+   steps:["Choisir un thème","Sélectionner les produits","Choisir 2 ou 3 couleurs","Placer le produit phare au centre et varier les hauteurs","Ajouter le décor et l'éclairage","Vérifier que les prix sont visibles"],mix:[2,5,0,4,1,3]}],
+ defi:[
+  ["Le rôle principal de la vitrine est de…",["Stocker les produits","Attirer et donner envie d'entrer","Cacher l'intérieur de la boutique"],1],
+  ["La zone qui vend le plus dans un rayon est…",["Au ras du sol","À hauteur des yeux","Tout en haut"],1],
+  ["Le facing, c'est…",["Aligner les produits face au client","Faire une remise","Compter le stock"],0],
+  ["En vitrine, les prix…",["Ne sont pas obligatoires","Doivent être visibles","Sont cachés pour intriguer"],1],
+  ["Une promotion s'affiche avec…",["Seulement le nouveau prix","L'ancien prix barré et le nouveau prix","Aucun prix"],1],
+  ["Une vitrine se change…",["Jamais","Régulièrement, selon les saisons et les événements","Une fois par an"],1]],
+ ann:[
+  ["Analyse de la vitrine de Noël : thème, produits, couleurs, décor","ta"],
+  ["2 points forts de cette vitrine","ta"],
+  ["1 idée pour l'améliorer","ta"],
+  ["Mon projet de vitrine : l'événement choisi","in","Saint-Valentin, soldes d'hiver, printemps, fête des mères…"],
+  ["Les produits Entrechat que je mets dans ma vitrine (au moins 5, de gammes différentes)","ta"],
+  ["Mes couleurs et mon décor","ta"],
+  ["Où je place le produit phare, et pourquoi","ta"],
+  ["Mon slogan pour la vitrine","in"]],
+ attendus:["Thème Noël / idées cadeaux ; produits : sacs, pochettes, chaussettes, bracelets, bougie sous cloche ; couleurs rose, blanc, lumière dorée ; décor : sapin en bois, flocons, paquets cadeaux, cœur « Idées cadeaux ».","Ex. : thème clair et de saison ; produits variés qui montrent les gammes ; couleurs harmonieuses avec l'enseigne rose ; message « Idées cadeaux » qui guide le client.","Ex. : ajouter des prix visibles depuis la rue ; éviter les reflets ; mettre un produit phare plus en valeur au centre.","Un événement cohérent avec la période et l'offre.","Au moins 5 produits de gammes différentes, adaptés à l'événement (bijoux, foulards, sacs, bougies, chaussures…).","2 ou 3 couleurs cohérentes avec le thème ; décor simple et éclairage.","Au centre, à hauteur des yeux, parce que c'est là que le regard se pose en premier.","Court, positif, en lien avec l'événement."],
+ auto:["Je connais le rôle de la vitrine.","Je connais les règles de présentation des produits.","Je sais afficher un prix correctement.","Je sais proposer un projet de vitrine cohérent.","J'ai travaillé en autonomie."]},
+m5:{
+ desc:"Tu découvres les étapes de la vente, la méthode CAP pour argumenter, et tu prépares tes arguments pour conseiller les clientes d'Entrechat.",
+ alert:"Appuie-toi sur tes ventes au <b>Pop-up Christmas Store</b> : ce que tu as vécu avec les clients est une vraie ressource ! Termine la mission par un <b>jeu de rôle</b> avec un camarade.",
+ role:"La gérante te fait confiance : tu peux maintenant conseiller les clientes. Elle te demande de préparer des arguments pour quelques produits phares de Noël et de t'entraîner à la vente.",
+ obj:["Connaître les étapes de la vente.","Découvrir le besoin du client avec des questions.","Argumenter avec la méthode CAP.","Répondre à une objection.","Proposer une vente additionnelle."],
+ todo:["Je lis les ressources R18 à R21.","Je réalise l'atelier (3 activités).","Je relève le défi (6 questions).","Je complète l'annexe 5.","Je m'entraîne en jeu de rôle avec un camarade (cliente / vendeur).","Je fais mon autoévaluation."],
+ res:[
+  {r:"R18",t:"Les étapes de la vente",h:`<ol><li><b>Accueillir</b> le client.</li><li><b>Découvrir ses besoins</b> avec des questions : pour qui ? pour quelle occasion ? quel style ? quel budget ? quelle pointure ou quelle taille ?</li><li><b>Présenter et argumenter</b> avec la méthode CAP.</li><li><b>Répondre aux objections</b>.</li><li><b>Conclure</b> la vente.</li><li><b>Proposer une vente additionnelle</b>.</li><li><b>Prendre congé</b>.</li></ol>`},
+  {r:"R19",t:"La méthode CAP",h:`<table><tr><th>C · Caractéristique</th><td>Ce qu'est le produit : matière, forme, taille, fonctionnement.</td></tr><tr><th>A · Avantage</th><td>Ce que le produit apporte au client.</td></tr><tr><th>P · Preuve</th><td>Ce qui prouve l'avantage : démonstration, étiquette, essai, avis.</td></tr></table><p style="margin-top:10px"><b>Exemple · bracelet à pièces interchangeables</b><br>C : « Ce bracelet a des pièces que l'on peut changer. »<br>A : « Vous changez de style selon votre tenue, avec un seul bijou. »<br>P : « Regardez, je vous montre : la pièce se change en quelques secondes. »</p><p><b>Exemple · bougie en grande jarre</b><br>C : « C'est une grande jarre en verre avec un couvercle. »<br>A : « Elle parfume votre pièce pendant longtemps. »<br>P : « La durée de combustion est indiquée sur l'étiquette. »</p>`},
+  {r:"R20",t:"Répondre aux objections",h:`<p>Une <b>objection</b>, c'est un frein du client (« c'est cher », « je vais réfléchir »). On ne se vexe pas, on suit 4 étapes : <b>écouter</b>, <b>reformuler</b>, <b>répondre</b> avec un argument, <b>vérifier</b> que le client est rassuré.</p><table><tr><th>« C'est un peu cher. »</th><td>Valoriser la qualité et la durée de vie, faire essayer, proposer un autre modèle si besoin.</td></tr><tr><th>« Je vais réfléchir. »</th><td>Proposer de mettre l'article de côté (réservation).</td></tr><tr><th>« Je ne sais pas si ça lui plaira. »</th><td>Poser des questions sur la personne et se renseigner sur les conditions d'échange de la boutique.</td></tr></table>`},
+  {r:"R21",t:"La vente additionnelle",h:`<p>On propose un <b>produit complémentaire</b> qui va avec l'achat, pour mieux satisfaire le client :</p><ul><li>Une robe → un foulard ou un bijou assorti</li><li>Des bottines → des chaussettes fantaisie</li><li>Une bougie pour offrir → un bijou ou une deuxième bougie</li></ul><p>On la propose naturellement, sans forcer : « Pour aller avec, je peux vous montrer… »</p>`}],
+ atelier:[
+  {type:'ordre',t:"Activité 1 · Les étapes de la vente",c:"Clique sur les étapes dans le bon ordre.",
+   steps:["Accueillir le client","Découvrir ses besoins","Présenter et argumenter (CAP)","Répondre aux objections","Conclure la vente","Proposer une vente additionnelle","Prendre congé"],mix:[4,1,6,0,3,5,2]},
+  {type:'classer',t:"Activité 2 · Caractéristique, avantage ou preuve ?",c:"Classe chaque phrase de l'argumentaire (ressource R19).",cats:["Caractéristique","Avantage","Preuve"],
+   items:[["« Ce bracelet a des pièces que l'on peut changer. »",0],["« Vous changez de style selon votre tenue. »",1],["« Je vous montre : la pièce se change en quelques secondes. »",2],["« C'est une grande jarre en verre avec un couvercle. »",0],["« Votre pièce sent bon pendant longtemps. »",1],["« La durée de combustion est indiquée sur l'étiquette. »",2]]},
+  {type:'choix',t:"Activité 3 · Que réponds-tu à la cliente ?",c:"Choisis la réponse la plus professionnelle.",
+   qs:[["Pour découvrir le besoin d'une cliente qui cherche un cadeau :",["« C'est pour offrir ? À qui pensez-vous ? »","« Vous voulez quoi ? »","« Dépêchez-vous, on ferme bientôt. »"],0],
+       ["La cliente dit : « C'est un peu cher… »",["« Ben, c'est le prix. »","« Je comprends. Ces bottines sont en cuir et très confortables, elles vous dureront plusieurs saisons. Voulez-vous les essayer ? »","« Allez voir ailleurs. »"],1],
+       ["La cliente dit : « Je vais réfléchir. »",["« D'accord, au revoir. »","« Bien sûr. Je peux vous les mettre de côté jusqu'à samedi, si vous le souhaitez. »","« Il faut vous décider maintenant. »"],1],
+       ["La cliente achète des bottines. Tu proposes :",["« Ce sera tout ? »","« Pour aller avec vos bottines, nous avons de jolies chaussettes assorties. Je vous les montre ? »","Rien du tout."],1]]}],
+ defi:[
+  ["Quelle est la 2e étape de la vente ?",["Conclure","Découvrir les besoins du client","Encaisser"],1],
+  ["Dans la méthode CAP, le A signifie…",["Avantage","Achat","Accueil"],0],
+  ["« Ce sac est en cuir » est…",["Une caractéristique","Une preuve","Une objection"],0],
+  ["Une objection, c'est…",["Un frein ou une hésitation du client","Une réduction","Un produit en rupture"],0],
+  ["Face à une objection, on commence par…",["Contredire le client","Écouter et reformuler","Changer de sujet"],1],
+  ["La vente additionnelle consiste à…",["Proposer un produit complémentaire","Augmenter le prix","Vendre deux fois le même produit"],0]],
+ ann:[
+  ["Mes questions pour découvrir le besoin d'une cliente qui cherche un cadeau de Noël","ta"],
+  ["Argumentaire CAP · produit 1 (un produit d'Entrechat)","ta","Produit : … / C : … / A : … / P : …"],
+  ["Argumentaire CAP · produit 2 (d'une autre gamme)","ta","Produit : … / C : … / A : … / P : …"],
+  ["Ma réponse à l'objection « C'est trop cher »","ta"],
+  ["Une vente additionnelle que je proposerais, et ma phrase","ta"],
+  ["Au Pop-up Christmas Store : une vente réussie que j'ai faite ou observée, et pourquoi elle a marché","ta"]],
+ attendus:["Questions ouvertes : « Pour qui est le cadeau ? », « Quel âge, quel style ? », « Pour quelle occasion ? », « Avez-vous un budget ? », « Quelles couleurs aime-t-elle ? »","Un produit réel de la boutique, avec C (ce qu'il est), A (ce qu'il apporte à la cliente) et P (preuve concrète) bien distingués.","Idem, pour une autre gamme (bijou, bougie, foulard, sac, chaussures…).","Écouter, reformuler, puis valoriser la qualité, le confort ou la durée de vie, proposer d'essayer ou un autre modèle ; vérifier que la cliente est rassurée.","Un produit cohérent avec l'achat, proposé naturellement : « Pour aller avec…, je peux vous montrer… »","Réponse personnelle : identifier ce qui a fonctionné (accueil, écoute, argument, sourire, conseil)."],
+ auto:["Je connais les étapes de la vente.","Je pose des questions pour découvrir le besoin.","Je sais argumenter avec la méthode CAP.","Je sais répondre à une objection.","Je propose une vente additionnelle."]},
+m6:{
+ desc:"Tu encaisses une vente, tu rends la monnaie sans erreur, tu soignes la prise de congé, puis tu proposes une idée pour fidéliser les clientes d'Entrechat.",
+ alert:"Prends une feuille de brouillon pour les calculs de monnaie !",
+ role:"En fin de journée, tu tiens la caisse. La gérante réfléchit aussi à une action pour donner envie à ses clientes de revenir plus souvent : elle te demande ton idée.",
+ obj:["Connaître les étapes de l'encaissement.","Rendre la monnaie sans erreur.","Soigner la prise de congé.","Proposer une action de fidélisation."],
+ todo:["Je lis les ressources R22 à R24.","Je réalise l'atelier (3 activités).","Je relève le défi (6 questions).","Je complète l'annexe 6.","Je fais mon autoévaluation."],
+ res:[
+  {r:"R22",t:"Les étapes de l'encaissement",h:`<ol><li><b>Annoncer le montant</b> : « Cela fait 45 €, s'il vous plaît. »</li><li><b>Demander le moyen de paiement</b> : carte bancaire, espèces, chèque…</li><li><b>Encaisser</b> : on pose le billet du client à part, sur la caisse, jusqu'à ce que la monnaie soit rendue.</li><li><b>Rendre la monnaie en comptant à voix haute.</b></li><li><b>Remettre le ticket</b> de caisse.</li><li><b>Emballer avec soin</b> (paquet cadeau si c'est pour offrir).</li><li><b>Prendre congé</b> : « Merci et très bonne journée ! »</li></ol>`},
+  {r:"R23",t:"Rendre la monnaie",h:`<p>On compte <b>en partant du prix</b> jusqu'à la somme donnée. C'est la méthode du complément.</p><p><b>Exemple</b> : l'achat coûte 45 €, la cliente donne un billet de 50 €.<br>« 45… et 5, 50 » → on rend <b>5 €</b>.</p><p><b>Exemple</b> : l'achat coûte 32,90 €, la cliente donne 40 €.<br>« 32,90… et 10 centimes, 33… et 2 €, 35… et 5 €, 40 » → on rend <b>7,10 €</b>.</p>`},
+  {r:"R24",t:"Fidéliser les clients",h:`<p><b>Fidéliser</b>, c'est donner envie au client de <b>revenir</b>. Un client fidèle achète régulièrement et recommande la boutique à son entourage.</p><ul><li><b>Carte de fidélité</b> : par exemple, une réduction après un certain nombre d'achats.</li><li><b>Fichier clients</b> : on peut prévenir les clientes des nouveautés, mais seulement <b>avec leur accord</b> (protection des données personnelles, RGPD).</li><li><b>Réseaux sociaux</b> : Instagram et Facebook pour montrer les nouveautés.</li><li><b>Événements</b> : soirée shopping, ventes privées.</li><li><b>Attentions</b> : un petit mot, un bon pour l'anniversaire.</li><li>Et surtout : la <b>qualité de l'accueil et du conseil</b>.</li></ul>`}],
+ atelier:[
+  {type:'choix',t:"Activité 1 · Je rends la monnaie",c:"Calcule la monnaie à rendre (ressource R23).",
+   qs:[["Achat de 45 €. La cliente donne un billet de 50 €.",["5 €","15 €","10 €"],0],["Une bougie à 32,90 €. La cliente donne 40 €.",["8,10 €","7,10 €","7,90 €"],1],["Un bracelet à 24,50 € et des chaussettes à 12 €. La cliente donne un billet de 50 €.",["14,50 €","12,50 €","13,50 €"],2],["Des bottines à 119 €. La cliente donne 2 billets de 50 € et 1 billet de 20 €.",["1 €","11 €","0,10 €"],0]]},
+  {type:'ordre',t:"Activité 2 · Les étapes de l'encaissement",c:"Clique sur les étapes dans le bon ordre.",
+   steps:["Annoncer le montant","Demander le moyen de paiement","Encaisser","Rendre la monnaie en comptant","Remettre le ticket et emballer","Prendre congé"],mix:[2,5,0,3,1,4]},
+  {type:'classer',t:"Activité 3 · Fidélise ou pas ?",c:"Est-ce que cette action donne envie à la cliente de revenir ?",cats:["Fidélise la cliente","Ne fidélise pas"],
+   items:[["Une carte de fidélité avec une réduction",0],["Un message pour l'anniversaire de la cliente (avec son accord)",0],["Une publication Instagram des nouveautés",0],["Un accueil froid et pressé",1],["Une invitation à une soirée shopping",0],["Oublier de dire au revoir",1]]}],
+ defi:[
+  ["Que fait-on du billet donné par la cliente pendant qu'on rend la monnaie ?",["On le range tout de suite","On le laisse à part, sur la caisse, jusqu'au rendu de la monnaie","On le rend"],1],
+  ["Achat de 18 €, la cliente donne 20 €. On rend…",["2 €","12 €","20 €"],0],
+  ["Fidéliser un client, c'est…",["Lui donner envie de revenir","Lui faire payer plus","Le faire attendre"],0],
+  ["Avant d'enregistrer les coordonnées d'une cliente, il faut…",["Rien de particulier","Lui demander son accord","Les partager sur Facebook"],1],
+  ["Quel outil sert aussi à fidéliser ?",["Les réseaux sociaux de la boutique","Une vitrine sale","Le bon de livraison"],0],
+  ["La meilleure fidélisation, c'est d'abord…",["La qualité de l'accueil et du conseil","Les prix les plus bas","Une grande boutique"],0]],
+ ann:[
+  ["Les étapes de l'encaissement, avec mes mots","ta"],
+  ["Calcul : une cliente achète un foulard à 29,90 € et une bougie à 24,50 €. Elle paie avec un billet de 100 €. Total à payer et monnaie à rendre (détaille ton calcul).","ta"],
+  ["Mon idée de fidélisation pour Entrechat : nom, principe, avantage pour la cliente","ta"],
+  ["Comment je la fais connaître (affiche en caisse, réseaux sociaux, au moment de l'encaissement…)","ta"],
+  ["Ce qu'il faut demander à la cliente avant d'enregistrer ses coordonnées","in"],
+  ["Ma phrase de prise de congé en caisse","in"]],
+ attendus:["Annoncer le montant, demander le moyen de paiement, encaisser (billet posé à part), rendre la monnaie en comptant, remettre le ticket, emballer, prendre congé.","Total : 29,90 + 24,50 = 54,40 €. Monnaie : 100 − 54,40 = 45,60 € (par ex. 54,40 → 54,50 → 55 → 60 → 100).","Une action réaliste pour une petite boutique : carte de fidélité, avantage anniversaire, soirée shopping, invitation aux nouveautés… avec un avantage clair pour la cliente.","Affichette en caisse, proposition orale à l'encaissement, publication Instagram / Facebook, mention sur le site.","Son accord (consentement) pour enregistrer et utiliser ses coordonnées.","« Merci de votre visite, très bonnes fêtes et à bientôt chez Entrechat ! »"],
+ auto:["Je connais les étapes de l'encaissement.","Je sais rendre la monnaie sans erreur.","Je soigne la prise de congé.","Je sais proposer une action de fidélisation.","J'ai travaillé en autonomie."]},
+m7:{
+ desc:"Tu prépares un oral de 5 minutes pour présenter ta PFMP chez Entrechat : ce que tu as appris, tes réalisations et une proposition pour la boutique.",
+ alert:"Tu peux préparer un support (diaporama ou affiche sur Canva) : <b>3 à 5 diapositives</b> suffisent, avec peu de texte et des images.",
+ role:"Ta PFMP se termine. La gérante te reçoit pour un entretien de bilan : elle veut savoir ce que tu as appris et ce que tu proposes pour sa boutique.",
+ obj:["Sélectionner l'essentiel des missions 1 à 6.","Présenter de façon claire et organisée.","Utiliser le vocabulaire professionnel.","Répondre aux questions."],
+ todo:["Je lis les ressources R25 à R27.","Je réalise l'atelier (3 activités).","Je relève le défi (6 questions).","Je prépare mon oral dans l'annexe 7 (et mon support si je veux).","Je m'entraîne et je me chronomètre (5 minutes).","Je fais mon autoévaluation."],
+ res:[
+  {r:"R25",t:"Le plan de mon oral (5 minutes)",h:`<ol><li><b>Je me présente et je présente Entrechat</b> (30 s).</li><li><b>L'accueil</b> : ce que j'ai fait et appris (1 min).</li><li><b>Le commerce</b> : la réception, le rangement, la vitrine (1 min).</li><li><b>La vente</b> : le conseil, l'argumentation, l'encaissement (1 min).</li><li><b>Ma proposition</b> pour la boutique : une vitrine ou une fidélisation (1 min).</li><li><b>Ce que je retiens</b> pour ma PFMP d'avril (30 s).</li></ol>`},
+  {r:"R26",t:"Réussir son oral",h:`<ul><li><b>Le regard</b> : regarder la personne, pas seulement ses notes.</li><li><b>La voix</b> : parler assez fort, pas trop vite.</li><li><b>La posture</b> : debout, droit, mains visibles, sans chewing-gum.</li><li><b>Le vocabulaire</b> : utiliser les mots du lexique.</li><li><b>Le support</b> : peu de texte, des images, une police lisible.</li><li><b>S'entraîner</b> et se chronométrer.</li></ul>`},
+  {r:"R27",t:"Ce qui sera évalué",h:`<table><tr><th>Contenu</th><td>Les missions sont présentées, avec des exemples concrets.</td></tr><tr><th>Organisation</th><td>Le plan est respecté et la durée (5 min) aussi.</td></tr><tr><th>Vocabulaire</th><td>Les mots professionnels sont utilisés correctement.</td></tr><tr><th>Communication</th><td>Regard, voix, posture.</td></tr><tr><th>Échange</th><td>Je réponds aux questions de façon claire et polie.</td></tr></table>`}],
+ atelier:[
+  {type:'ordre',t:"Activité 1 · Le plan de l'oral",c:"Clique sur les parties dans le bon ordre (ressource R25).",
+   steps:["Je me présente et je présente Entrechat","L'accueil","Le commerce","La vente","Ma proposition pour la boutique","Ce que je retiens pour ma PFMP"],mix:[3,0,5,2,4,1]},
+  {type:'classer',t:"Activité 2 · À faire ou à éviter ?",c:"Pendant l'oral (ressource R26).",cats:["À faire","À éviter"],
+   items:[["Regarder la personne qui m'écoute",0],["Lire mes notes mot à mot",1],["Utiliser le vocabulaire professionnel",0],["Mâcher un chewing-gum",1],["Parler assez fort et pas trop vite",0],["Mettre beaucoup de texte sur les diapositives",1]]},
+  {type:'choix',t:"Activité 3 · Je parle comme un professionnel",c:"Choisis la phrase la plus professionnelle.",
+   qs:[["« J'ai rangé les cartons. »",["« J'ai réceptionné la livraison et rangé les produits en réserve. »","« J'ai fait des trucs avec les cartons. »","« J'ai bougé des boîtes. »"],0],
+       ["« J'ai parlé aux gens qui entraient. »",["« J'ai discuté. »","« J'ai assuré l'accueil physique des clients. »","« J'étais là. »"],1],
+       ["« J'ai dit pourquoi le produit est bien. »",["« J'ai fait de la pub. »","« J'ai baratiné. »","« J'ai argumenté avec la méthode CAP. »"],2],
+       ["« J'ai mis les produits bien droits. »",["« J'ai fait le facing du rayon. »","« J'ai rangé un peu. »","« J'ai bougé les produits. »"],0]]}],
+ defi:[
+  ["Combien de temps dure l'oral ?",["2 minutes","5 minutes","20 minutes"],1],
+  ["Quelle est la première étape de l'accueil ?",["Saluer avec le sourire","Encaisser","Argumenter"],0],
+  ["Le document qui accompagne les cartons livrés s'appelle…",["La facture","Le bon de livraison","Le ticket de caisse"],1],
+  ["La zone qui vend le plus dans un rayon est…",["À hauteur des yeux","Au sol","Derrière la caisse"],0],
+  ["CAP signifie…",["Caractéristique, Avantage, Preuve","Client, Achat, Paiement","Conseil, Accueil, Prix"],0],
+  ["Fidéliser un client, c'est…",["Lui donner envie de revenir","Lui vendre le plus cher possible","Ne plus le servir"],0]],
+ ann:[
+  ["Ma présentation (30 s) : qui je suis, la boutique Entrechat","ta"],
+  ["L'accueil : ce que j'ai fait et appris","ta"],
+  ["Le commerce : ce que j'ai fait et appris","ta"],
+  ["La vente : ce que j'ai fait et appris","ta"],
+  ["Ma proposition pour la boutique (vitrine ou fidélisation)","ta"],
+  ["Ce que je retiens pour ma PFMP d'avril","ta"],
+  ["Les 5 mots du lexique que j'utiliserai à l'oral","in"]],
+ attendus:["Prénom, classe, présentation courte d'Entrechat (boutique indépendante de mode et d'accessoires à Dombasle, 6 gammes, concept).","Étapes de l'accueil, accueil téléphonique, fiche message, attitude professionnelle.","Réception (contrôle, anomalies), rangement (pointures, PEPS), vitrine et facing, affichage des prix.","Découverte des besoins, CAP, objections, vente additionnelle, encaissement.","Reprise argumentée du projet de vitrine (M4) ou de l'idée de fidélisation (M6).","Compétences acquises et objectifs personnels pour la PFMP.","Ex. : accueil physique, facing, bon de livraison, méthode CAP, fidélisation."],
+ auto:["Je sais présenter la boutique et mes missions.","Mon oral est organisé et respecte la durée.","J'utilise le vocabulaire professionnel.","Je sais répondre aux questions.","Je me suis entraîné(e)."]}
 };
 const LEX=[
  ["Le magasin","Gamme","Ensemble de produits de même nature (ex. : les chaussures, les bougies)."],
@@ -240,7 +419,21 @@ const LEX=[
  ["L'accueil","Question ouverte","Question à laquelle on ne peut pas répondre par oui ou non (« Que recherchez-vous ? »)."],
  ["L'accueil","Prise de congé","Dernière étape de l'accueil : on remercie et on salue le client."],
  ["L'accueil","Fiche message","Document qui permet de noter un message téléphonique pour le transmettre."],
- ["L'accueil","Règle des 4 × 20","20 secondes, 20 mots, 20 gestes, 20 cm : tout se joue au premier contact."]];
+ ["L'accueil","Règle des 4 × 20","20 secondes, 20 mots, 20 gestes, 20 cm : tout se joue au premier contact."],
+ ["Le commerce","Bon de commande","Liste des produits que le magasin demande à son fournisseur."],
+ ["Le commerce","Bon de livraison","Document qui accompagne la marchandise et liste ce que le fournisseur a envoyé."],
+ ["Le commerce","Réserves","Remarques écrites sur le bon du transporteur quand un colis arrive abîmé ou incomplet."],
+ ["Le commerce","Anomalie","Différence entre ce qui était commandé et ce qui est livré (manquant, erreur, produit abîmé)."],
+ ["Le commerce","PEPS","Premier entré, premier sorti : on vend d'abord le stock le plus ancien."],
+ ["Le commerce","Vitrine","Espace visible de la rue qui attire les passants et leur donne envie d'entrer."],
+ ["Le commerce","Facing","Produits alignés, face au client, rayon bien rempli."],
+ ["Le commerce","Étiquetage","Affichage du prix TTC en euros, lisible, sur le produit ou à côté."],
+ ["La vente","Méthode CAP","Caractéristique, Avantage, Preuve : la méthode pour argumenter."],
+ ["La vente","Objection","Frein ou hésitation du client (« c'est cher », « je vais réfléchir »)."],
+ ["La vente","Vente additionnelle","Proposer un produit complémentaire à l'achat du client."],
+ ["La vente","Encaissement","Étape où le client paie : montant, paiement, monnaie, ticket."],
+ ["La vente","Fidélisation","Actions qui donnent envie au client de revenir."],
+ ["La vente","Fichier clients","Liste des coordonnées des clients, à constituer seulement avec leur accord."]];
 
 /* ============ ÉTAT ============ */
 const KEY='entrechat-v1';
@@ -483,7 +676,7 @@ function profSuivi(el){
     if(!studs.length){document.getElementById('po').innerHTML='';return}
     const old=S;const rows=studs.map(o=>{S=o;const r={o,g:gProg(),st:ready.reduce((t,m)=>t+starsOf(m.id),0),mp:ready.map(m=>mProg(m.id))};return r});S=old;
     document.getElementById('po').innerHTML=`<div class="card" style="padding:0;overflow-x:auto;margin-top:16px"><table><tr><th>Élève</th><th>Progression</th>${ready.map(m=>`<th>M${m.n}</th>`).join('')}<th>Étoiles</th><th></th></tr>
-      ${rows.map((r,i)=>`<tr><td><b>${esc(r.o.name)}</b></td><td>${r.g} %</td>${r.mp.map(p=>`<td>${p} %</td>`).join('')}<td>${'★'.repeat(r.st)||'—'}</td><td><button class="btn3" data-v="${i}" style="min-height:34px;padding:4px 12px">Voir le détail</button></td></tr>`).join('')}</table></div><div id="pd"></div>`;
+      ${rows.map((r,i)=>`<tr><td><b>${esc(r.o.name)}</b></td><td>${r.g} %</td>${r.mp.map(p=>`<td>${p} %</td>`).join('')}<td>${r.st} / ${ready.length*3} ★</td><td><button class="btn3" data-v="${i}" style="min-height:34px;padding:4px 12px">Voir le détail</button></td></tr>`).join('')}</table></div><div id="pd"></div>`;
     document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{profDetail(rows[+b.dataset.v].o);document.getElementById('pd').scrollIntoView({behavior:'smooth'})})};
   document.getElementById('pv').onclick=run;if(PROF_CODES)run();
 }
